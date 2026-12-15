@@ -1,0 +1,290 @@
+{
+ "Ballantyne 2002": {
+  "doi": "10.1016/S0277-3791(02)00005-7",
+  "ok": true,
+  "title": "Paraglacial geomorphology",
+  "year": 2002,
+  "journal": "Quaternary Science Reviews",
+  "vol": "21",
+  "page": "1935-2017"
+ },
+ "Baraer 2012": {
+  "doi": "10.3189/2012JoG11J186",
+  "ok": true,
+  "title": "Glacier recession and water resources in Peru\u2019s Cordillera Blanca",
+  "year": 2012,
+  "journal": "Journal of Glaciology",
+  "vol": "58",
+  "page": "134-150"
+ },
+ "Bathurst 1985": {
+  "doi": "10.1061/(ASCE)0733-9429(1985)111:4(625)",
+  "ok": true,
+  "title": "Flow Resistance Estimation in Mountain Rivers",
+  "year": 1985,
+  "journal": "Journal of Hydraulic Engineering",
+  "vol": "111",
+  "page": "625-643"
+ },
+ "Buffington Montgomery 1997": {
+  "doi": "10.1029/96WR03190",
+  "ok": true,
+  "title": "A systematic analysis of eight decades of incipient motion studies, with special reference",
+  "year": 1997,
+  "journal": "Water Resources Research",
+  "vol": "33",
+  "page": "1993-2029"
+ },
+ "Buffington Montgomery 1999": {
+  "doi": "10.1029/1999WR900232",
+  "ok": true,
+  "title": "Effects of sediment supply on surface textures of gravel\u2010bed rivers",
+  "year": 1999,
+  "journal": "Water Resources Research",
+  "vol": "35",
+  "page": "3523-3530"
+ },
+ "Carrivick Heckmann 2017": {
+  "doi": "10.1016/j.geomorph.2017.01.037",
+  "ok": true,
+  "title": "Short-term geomorphological evolution of proglacial systems",
+  "year": 2017,
+  "journal": "Geomorphology",
+  "vol": "287",
+  "page": "3-28"
+ },
+ "Church 2006": {
+  "doi": "10.1146/annurev.earth.33.092203.122721",
+  "ok": true,
+  "title": "BED MATERIAL TRANSPORT AND THE MORPHOLOGY OF ALLUVIAL RIVER CHANNELS",
+  "year": 2006,
+  "journal": "Annual Review of Earth and Planetary Sci",
+  "vol": "34",
+  "page": "325-354"
+ },
+ "Dietrich 1989": {
+  "doi": "10.1038/340215a0",
+  "ok": true,
+  "title": "Sediment supply and the development of the coarse surface layer in gravel-bedded rivers",
+  "year": 1989,
+  "journal": "Nature",
+  "vol": "340",
+  "page": "215-217"
+ },
+ "Drusch 2012": {
+  "doi": "10.1016/j.rse.2011.11.026",
+  "ok": true,
+  "title": "Sentinel-2: ESA's Optical High-Resolution Mission for GMES Operational Services",
+  "year": 2012,
+  "journal": "Remote Sensing of Environment",
+  "vol": "120",
+  "page": "25-36"
+ },
+ "Ferguson 2007": {
+  "doi": "10.1029/2006WR005422",
+  "ok": true,
+  "title": "Flow resistance equations for gravel\u2010 and boulder\u2010bed streams",
+  "year": 2007,
+  "journal": "Water Resources Research",
+  "vol": "43",
+  "page": "2006WR005422"
+ },
+ "Ferguson Church 2004": {
+  "doi": "10.1306/051204740933",
+  "ok": true,
+  "title": "A Simple Universal Equation for Grain Settling Velocity",
+  "year": 2004,
+  "journal": "Journal of Sedimentary Research",
+  "vol": "74",
+  "page": "933-937"
+ },
+ "Guittard 2017": {
+  "doi": "10.1007/s10661-017-6353-0",
+  "ok": true,
+  "title": "Trace-metal contamination in the glacierized Rio Santa watershed, Peru",
+  "year": 2017,
+  "journal": "Environmental Monitoring and Assessment",
+  "vol": "189",
+  "page": "649"
+ },
+ "Harrigan 2020": {
+  "doi": "10.5194/essd-12-2043-2020",
+  "ok": true,
+  "title": "GloFAS-ERA5 operational global river discharge reanalysis 1979\u2013present",
+  "year": 2020,
+  "journal": "Earth System Science Data",
+  "vol": "12",
+  "page": "2043-2060"
+ },
+ "Herman Usher 2017": {
+  "doi": "10.21105/joss.00097",
+  "ok": true,
+  "title": "SALib: An open-source Python library for Sensitivity Analysis",
+  "year": 2017,
+  "journal": "The Journal of Open Source Software",
+  "vol": "2",
+  "page": "97"
+ },
+ "Lamb 2008": {
+  "doi": "10.1029/2007JF000831",
+  "ok": true,
+  "title": "Is the critical Shields stress for incipient sediment motion dependent on channel\u2010bed slop",
+  "year": 2008,
+  "journal": "Journal of Geophysical Research: Earth S",
+  "vol": "113",
+  "page": "2007JF000831"
+ },
+ "McFeeters 1996": {
+  "doi": "10.1080/01431169608948714",
+  "ok": true,
+  "title": "The use of the Normalized Difference Water Index (NDWI) in the delineation of open water f",
+  "year": 1996,
+  "journal": "International Journal of Remote Sensing",
+  "vol": "17",
+  "page": "1425-1432"
+ },
+ "Morera 2013": {
+  "doi": "10.5194/hess-17-4641-2013",
+  "ok": true,
+  "title": "Pertinent spatio-temporal scale of observation to understand suspended sediment yield cont",
+  "year": 2013,
+  "journal": "Hydrology and Earth System Sciences",
+  "vol": "17",
+  "page": "4641-4657"
+ },
+ "Morera 2017": {
+  "doi": "10.1038/s41598-017-12220-x",
+  "ok": true,
+  "title": "The impact of extreme El Ni\u00f1o events on modern sediment transport along the western Peruvi",
+  "year": 2017,
+  "journal": "Scientific Reports",
+  "vol": "7",
+  "page": "11947"
+ },
+ "Nitsche 2011": {
+  "doi": "10.1029/2011WR010645",
+  "ok": true,
+  "title": "Evaluation of bedload transport predictions using flow resistance equations to account for",
+  "year": 2011,
+  "journal": "Water Resources Research",
+  "vol": "47",
+  "page": "2011WR010645"
+ },
+ "Parker Klingeman 1982": {
+  "doi": "10.1029/WR018i005p01409",
+  "ok": true,
+  "title": "On why gravel bed streams are paved",
+  "year": 1982,
+  "journal": "Water Resources Research",
+  "vol": "18",
+  "page": "1409-1423"
+ },
+ "Pfeiffer 2017": {
+  "doi": "10.1073/pnas.1612907114",
+  "ok": true,
+  "title": "Sediment supply controls equilibrium channel geometry in gravel rivers",
+  "year": 2017,
+  "journal": "Proceedings of the National Academy of S",
+  "vol": "114",
+  "page": "3346-3351"
+ },
+ "Phillips Jerolmack 2016": {
+  "doi": "10.1126/science.aad3348",
+  "ok": true,
+  "title": "Self-organization of river channels as a critical filter on climate signals",
+  "year": 2016,
+  "journal": "Science",
+  "vol": "352",
+  "page": "694-697"
+ },
+ "Recking 2013": {
+  "doi": "10.1061/(ASCE)HY.1943-7900.0000653",
+  "ok": true,
+  "title": "Simple Method for Calculating Reach-Averaged Bed-Load Transport",
+  "year": 2013,
+  "journal": "Journal of Hydraulic Engineering",
+  "vol": "139",
+  "page": "70-75"
+ },
+ "Rickenmann 2001": {
+  "doi": "10.1029/2001WR000319",
+  "ok": true,
+  "title": "Comparison of bed load transport in torrents and gravel bed streams",
+  "year": 2001,
+  "journal": "Water Resources Research",
+  "vol": "37",
+  "page": "3295-3305"
+ },
+ "Rickenmann Recking 2011": {
+  "doi": "10.1029/2010WR009793",
+  "ok": true,
+  "title": "Evaluation of flow resistance in gravel\u2010bed rivers through a large field data set",
+  "year": 2011,
+  "journal": "Water Resources Research",
+  "vol": "47",
+  "page": "2010WR009793"
+ },
+ "Saltelli 2010": {
+  "doi": "10.1016/j.cpc.2009.09.018",
+  "ok": true,
+  "title": "Variance based sensitivity analysis of model output. Design and estimator for the total se",
+  "year": 2010,
+  "journal": "Computer Physics Communications",
+  "vol": "181",
+  "page": "259-270"
+ },
+ "Sobol 2001": {
+  "doi": "10.1016/S0378-4754(00)00270-6",
+  "ok": true,
+  "title": "Global sensitivity indices for nonlinear mathematical models and their Monte Carlo estimat",
+  "year": 2001,
+  "journal": "Mathematics and Computers in Simulation",
+  "vol": "55",
+  "page": "271-280"
+ },
+ "Turowski 2010": {
+  "doi": "10.1111/j.1365-3091.2009.01140.x",
+  "ok": true,
+  "title": "The partitioning of the total sediment load of a river into suspended load and bedload: a ",
+  "year": 2010,
+  "journal": "Sedimentology",
+  "vol": "57",
+  "page": "1126-1146"
+ },
+ "Vuille 2018": {
+  "doi": "10.1016/j.earscirev.2017.09.019",
+  "ok": true,
+  "title": "Rapid decline of snow and ice in the tropical Andes \u2013 Impacts, uncertainties and challenge",
+  "year": 2018,
+  "journal": "Earth-Science Reviews",
+  "vol": "176",
+  "page": "195-213"
+ },
+ "Wilcock Crowe 2003": {
+  "doi": "10.1061/(ASCE)0733-9429(2003)129:2(120)",
+  "ok": true,
+  "title": "Surface-based Transport Model for Mixed-Size Sediment",
+  "year": 2003,
+  "journal": "Journal of Hydraulic Engineering",
+  "vol": "129",
+  "page": "120-128"
+ },
+ "Wong Parker 2006": {
+  "doi": "10.1061/(ASCE)0733-9429(2006)132:11(1159)",
+  "ok": true,
+  "title": "Reanalysis and Correction of Bed-Load Relation of Meyer-Peter and M\u00fcller Using Their Own D",
+  "year": 2006,
+  "journal": "Journal of Hydraulic Engineering",
+  "vol": "132",
+  "page": "1159-1168"
+ },
+ "Xu 2006": {
+  "doi": "10.1080/01431160600589179",
+  "ok": true,
+  "title": "Modification of normalised difference water index (NDWI) to enhance open water features in",
+  "year": 2006,
+  "journal": "International Journal of Remote Sensing",
+  "vol": "27",
+  "page": "3025-3033"
+ }
+}
