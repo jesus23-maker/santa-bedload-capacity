@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article and this repository."
+title: "Bedload capacity of the Santa River (Peru), 1998-2025: code and data"
+version: 1.1.0
+date-released: 2026-12-14
+license: MIT
+authors:
+  - family-names: "Jesús Aranda"
+    given-names: "Diego Roy"
+    orcid: "https://orcid.org/0000-0002-3333-5435"
+    affiliation: "Universidad Nacional Agraria La Molina"
+  - family-names: "Mejía Marcacuzco"
+    given-names: "Jesús Abel"
+    affiliation: "Universidad Nacional Agraria La Molina"
+repository-code: "https://github.com/jesus23-maker/santa-bedload-capacity"
+keywords: [bedload, sediment transport, Sobol sensitivity, Sentinel-2, braided river, Andes]

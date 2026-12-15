@@ -1,0 +1,10 @@
+numpy
+scipy
+matplotlib
+rasterio
+pyproj
+shapely
+pystac-client
+SALib
+pillow
+requests
