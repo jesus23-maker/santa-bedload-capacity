@@ -1,0 +1,31 @@
+{
+  "title": "Bedload capacity of the Santa River (Peru), 1998-2025: code and data",
+  "upload_type": "software",
+  "description": "Code and data for the article 'Where slope rules and where it does not: bedload capacity, braided storage reaches and supply limitation in a deglaciating, mined Andean river (Santa River, Peru)'. Daily bedload capacity along 145 km of the Santa River from observed discharge, Sentinel-2 channel widths, Copernicus GLO-30 slopes, three transport-formula families and Sobol sensitivity analysis.",
+  "creators": [
+    {
+      "name": "Jesús Aranda, Diego Roy",
+      "affiliation": "Universidad Nacional Agraria La Molina",
+      "orcid": "0000-0002-3333-5435"
+    },
+    {
+      "name": "Mejía Marcacuzco, Jesús Abel",
+      "affiliation": "Universidad Nacional Agraria La Molina"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "bedload",
+    "sediment transport",
+    "Sobol sensitivity",
+    "Sentinel-2",
+    "braided river",
+    "Andes",
+    "Santa River",
+    "observed discharge",
+    "Recking 2013"
+  ],
+  "access_right": "open",
+  "version": "1.1.0",
+  "publication_date": "2026-12-14"
+}
